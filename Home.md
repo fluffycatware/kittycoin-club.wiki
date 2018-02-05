@@ -5,4 +5,4 @@
 * [Development Environment](https://github.com/fluffycatware/kittycoin-club/wiki/Development-Environment)
 
 ### Contributing
-* Git Flow
+* [Git Flow](https://github.com/fluffycatware/kittycoin-club/wiki/Git-Flow)
