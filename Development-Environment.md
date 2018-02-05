@@ -1,5 +1,3 @@
-# Development Environment
-
 In order to develop this contract the following steps were taken to setup the environment.
 
 ### ganache-cli
