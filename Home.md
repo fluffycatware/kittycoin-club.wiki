@@ -2,8 +2,7 @@
 ## Contents
 
 ### Setup
-* Development Environment
+* [Development Environment](https://github.com/fluffycatware/kittycoin-club/wiki/Development-Environment)
 
 ### Contributing
-* Introduction
 * Git Flow
